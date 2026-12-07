@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Nakulan Sundarraju — ECE @ TUM</title>
-<meta name="description" content="Portfolio of Nakulan Sundarraju, Electrical & Computer Engineering student at TUM Munich."/>
+<meta name="description" content="Portfolio of Nakulan Sundarraju, Electrical Engineering & Information Technology student at TUM Munich."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet"/>
@@ -165,7 +165,7 @@ h1.hero-name em{
 .hero-sub{
   margin-top:1.25rem;
   font-size:clamp(1rem,1.8vw,1.2rem);
-  color:var(--c-muted);line-height:1.55;max-width:40ch;
+  color:var(--c-muted);line-height:1.55;max-width:44ch;
   opacity:0;animation:fadeUp .8s var(--ease-out) .35s forwards;
 }
 .hero-cta{
@@ -260,7 +260,7 @@ h1.hero-name em{
 
 /* ── HIGHLIGHTS ── */
 .highlights-grid{
-  display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;
   margin-top:2rem;
 }
 .hl-card{
@@ -278,14 +278,14 @@ h1.hero-name em{
 .hl-card:hover::before{opacity:1}
 .hl-num{
   font-family:var(--font-display);font-style:italic;
-  font-size:clamp(2.5rem,5vw,4rem);
+  font-size:clamp(2.25rem,4.5vw,3.5rem);
   color:var(--c-accent);line-height:1;margin-bottom:.75rem;
 }
 .hl-title{font-size:1.1rem;font-weight:600;margin-bottom:.5rem}
 .hl-desc{font-size:.9rem;color:var(--c-muted);line-height:1.6}
 
 /* ── SKILLS ── */
-.skills-layout{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2rem}
+.skills-layout{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:2rem}
 .skill-card{
   padding:1.75rem;
   background:var(--c-bg2);border:1px solid var(--c-border);border-radius:12px;
@@ -296,7 +296,18 @@ h1.hero-name em{
   font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;
   text-transform:uppercase;color:var(--c-muted);margin-bottom:1.25rem;
 }
-.skill-name{font-size:1.1rem;font-weight:600;margin-bottom:1.5rem}
+.skill-name{font-size:1.1rem;font-weight:600;margin-bottom:1.25rem}
+.skill-list{list-style:none;display:flex;flex-direction:column;gap:.65rem;margin-bottom:1.25rem}
+.skill-tag-item{
+  font-size:13px;color:var(--c-text);
+  padding:.45rem .7rem;border-radius:6px;
+  background:var(--c-bg3);border:1px solid var(--c-border);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.skill-badge{
+  font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--c-accent);
+}
 .skill-item{margin-bottom:1rem}
 .skill-item:last-child{margin-bottom:0}
 .skill-meta{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.4rem}
@@ -403,6 +414,10 @@ footer{
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 
 /* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .skills-layout{grid-template-columns:repeat(2,1fr)}
+  .highlights-grid{grid-template-columns:1fr}
+}
 @media(max-width:860px){
   .hero-grid,.about-layout,.skills-layout,.contact-box{grid-template-columns:1fr}
   .highlights-grid{grid-template-columns:1fr}
@@ -446,9 +461,10 @@ footer{
       </a>
     <nav>
       <a href="#about">About</a>
-      <a href="#highlights">Highlights</a>
+      <a href="#highlights">Awards &amp; Roles</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
       <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
         <svg id="themeIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -466,17 +482,16 @@ footer{
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-grid wrap">
       <div>
-        <div class="hero-eyebrow">ECE Student · TU Munich</div>
+        <div class="hero-eyebrow">Electrical Engineering &amp; IT · TU Munich</div>
         <h1 class="hero-name">Nakulan<em>Sundarraju</em></h1>
-        <p class="hero-sub">Electrical & Computer Engineering student with a passion for embedded systems, precision work, and building things that matter.</p>
+        <p class="hero-sub">Electrical Engineering &amp; Information Technology student at TU Munich bridging circuit analysis, embedded systems, algorithms, and team leadership.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="mailto:nakulan.sundarraju@tum.de">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             Get in touch
           </a>
-          
-          <!-- NEW DOWNLOAD BUTTON -->
-          <a class="btn btn-ghost" href="CV - Nakulan Sundarraju.pdf" download="CV - Nakulan Sundarraju.pdf">
+
+          <a class="btn btn-ghost" href="00CV_Nakulan_Sundarraju_EN.pdf" download="00CV_Nakulan_Sundarraju_EN.pdf">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download CV
           </a>
@@ -486,26 +501,25 @@ footer{
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
         </div>
-
       </div>
       <aside class="hero-card" aria-label="Quick profile">
         <div class="hc-row">
-          <div><div class="hc-label">Status</div><div class="hc-val"><span class="status-dot">Available for roles</span></div></div>
+          <div><div class="hc-label">Current Role</div><div class="hc-val"><span class="status-dot">Working Student · Autobahn GmbH</span></div></div>
         </div>
         <div class="hc-row">
           <div><div class="hc-label">Location</div><div class="hc-val">Munich, Germany</div></div>
-          <div><div class="hc-label">Postal</div><div class="hc-val">81549</div></div>
+          <div><div class="hc-label">Degree</div><div class="hc-val">B.Sc. <span class="accent">EE &amp; IT</span></div></div>
         </div>
         <div class="hc-row">
-          <div><div class="hc-label">Degree</div><div class="hc-val">B.Sc. <span class="accent">ECE</span></div></div>
+          <div><div class="hc-label">University</div><div class="hc-val">TU Munich (TUM)</div></div>
           <div><div class="hc-label">Since</div><div class="hc-val">Oct 2025</div></div>
         </div>
         <div class="hc-row">
-          <div><div class="hc-label">German</div><div class="hc-val"><span class="accent">C2</span> Native-level</div></div>
-          <div><div class="hc-label">English</div><div class="hc-val"><span class="accent">C2</span> Fluent</div></div>
+          <div><div class="hc-label">German</div><div class="hc-val"><span class="accent">C2</span> Native / Full Prof.</div></div>
+          <div><div class="hc-label">English</div><div class="hc-val"><span class="accent">C2</span> Native / Full Prof.</div></div>
         </div>
         <div class="hc-row">
-          <div style="grid-column:1/-1"><div class="hc-label">University</div><div class="hc-val">Technical University of Munich</div></div>
+          <div style="grid-column:1/-1"><div class="hc-label">Focus Areas</div><div class="hc-val">Embedded Systems · Circuit Analysis · Algorithms &amp; Photovoltaics</div></div>
         </div>
       </aside>
     </div>
@@ -515,58 +529,64 @@ footer{
   <section class="section" id="about">
     <div class="wrap">
       <div class="reveal">
-        <div class="section-tag">About me</div>
+        <div class="section-tag">Profile</div>
         <h2 class="section-title">Technically curious,<br>built to deliver.</h2>
-        <p class="section-desc">I'm studying Electrical & Computer Engineering at TUM — where theory meets the kind of practice that actually matters.</p>
+        <p class="section-desc">Electrical Engineering &amp; Information Technology student at TU Munich with a strong foundation in circuit analysis, embedded systems, and team leadership.</p>
       </div>
       <div class="about-layout">
         <div class="about-text reveal">
-          <p>My interest lives at the intersection of <strong>theory and practice</strong> — embedded systems, programming microcontrollers, and solving problems that don't have a clean textbook answer.</p>
-          <p>I'm drawn to work that demands <strong>precision and structure</strong>. Whether leading a 28-person robotics team or debugging a C++ program, I show up the same way: methodical, reliable, and genuinely invested.</p>
-          <p>Currently looking for <strong>working student positions, internships,</strong> and technical collaborations where I can contribute meaningfully and keep learning fast.</p>
+          <p>I am driven to bridge <strong>theoretical engineering with precise, real-world implementation</strong> — from multi-port network analysis and schematic inspection to AVR microcontroller firmware development in C.</p>
+          <p>At <strong>Autobahn GmbH des Bundes</strong> in Munich, I work as a technical working student supporting projects involving algorithms and photovoltaics within the Operations and Traffic division, including site visits to align technical requirements with on-site teams.</p>
+          <p>Whether leading a 28-member robotics team through a full design, build, and competition cycle at TUM or collaborating on field and lab tasks, I bring structure, precision, and accountability.</p>
           <div class="chips">
-            <span class="chip">C/C++ Programming</span>
-            <span class="chip">Python</span>
-            <span class="chip">Microcontrollers</span>
-            <span class="chip">Team Leadership</span>
-            <span class="chip">Embedded Systems</span>
+            <span class="chip">Python (Advanced)</span>
+            <span class="chip">C / C++ (Proficient)</span>
+            <span class="chip">AVR Microcontrollers</span>
+            <span class="chip">Multi-Port Network Theory</span>
+            <span class="chip">Algorithms &amp; Photovoltaics</span>
+            <span class="chip">Team Coordination</span>
           </div>
         </div>
         <div class="about-right">
           <div class="stat-box reveal reveal-d1">
             <div class="stat-num">1,3</div>
-            <div class="stat-desc">Abitur grade — top of graduating class, 2025</div>
+            <div class="stat-desc">Abitur GPA (1.0 best, 4.0 pass) — top of class at Peter-Vischer-Schule</div>
           </div>
           <div class="stat-box reveal reveal-d2">
             <div class="stat-num">28</div>
-            <div class="stat-desc">Team members led in TUM robotics project</div>
+            <div class="stat-desc">Robotics team members led through design, build &amp; competition (2025/26)</div>
           </div>
           <div class="stat-box reveal reveal-d3">
-            <div class="stat-num">2×</div>
-            <div class="stat-desc">Languages at C2 level — German & English</div>
+            <div class="stat-num">2× C2</div>
+            <div class="stat-desc">Native / full professional proficiency in German &amp; English</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- HIGHLIGHTS -->
+  <!-- AWARDS & ACTIVITIES -->
   <section class="section" id="highlights">
     <div class="wrap">
       <div class="reveal">
-        <div class="section-tag">Honors & Roles</div>
+        <div class="section-tag">Awards &amp; Activities</div>
         <h2 class="section-title">Highlights</h2>
       </div>
       <div class="highlights-grid">
         <article class="hl-card reveal reveal-d1">
-          <div class="hl-num">1,3</div>
-          <div class="hl-title">Top of graduating class</div>
-          <div class="hl-desc">Graduated from Peter-Vischer-Schule Nuremberg in 2025 with a final grade average of 1.3 — the strongest result in my year group.</div>
+          <div class="hl-num">GPA 1,3</div>
+          <div class="hl-title">Top Graduate · Peter-Vischer-Schule</div>
+          <div class="hl-desc">Graduated top of the class in Nuremberg (2025) with an Abitur GPA of 1.3 (scale: 1.0 best, 4.0 pass) and advanced coursework in natural sciences and technology.</div>
         </article>
         <article class="hl-card reveal reveal-d2">
-          <div class="hl-num">2022–23</div>
-          <div class="hl-title">Elected School Representative</div>
-          <div class="hl-desc">Voted by peers to represent students across the school — coordinating interests, facilitating communication, and driving initiatives between students and faculty.</div>
+          <div class="hl-num">28 Members</div>
+          <div class="hl-title">Robotics Team Lead · TUM (2025/26)</div>
+          <div class="hl-desc">Led a 28-member interdisciplinary robotics team at the Technical University of Munich through the full design, build, and competition cycle.</div>
+        </article>
+        <article class="hl-card reveal reveal-d3">
+          <div class="hl-num">2022/23</div>
+          <div class="hl-title">Elected Student Representative</div>
+          <div class="hl-desc">Served as elected student representative for the 2022/23 academic year, advocating for peers and coordinating initiatives (Hans-Sachs-Gymnasium / Peter-Vischer-Schule, Nuremberg).</div>
         </article>
       </div>
     </div>
@@ -576,49 +596,55 @@ footer{
   <section class="section" id="skills">
     <div class="wrap">
       <div class="reveal">
-        <div class="section-tag">Competencies</div>
-        <h2 class="section-title">Skills</h2>
+        <div class="section-tag">Technical Skills &amp; Languages</div>
+        <h2 class="section-title">Competencies</h2>
       </div>
       <div class="skills-layout">
         <article class="skill-card reveal reveal-d1" data-skill-card>
-          <div class="skill-cat">Technical</div>
-          <div class="skill-name">Programming</div>
+          <div class="skill-cat">Programming</div>
+          <div class="skill-name">Software &amp; Code</div>
           <div class="skill-item">
-            <div class="skill-meta"><span class="skill-label">Python</span><span class="skill-pct">75%</span></div>
+            <div class="skill-meta"><span class="skill-label">Python · Advanced</span><span class="skill-pct">85%</span></div>
+            <div class="bar"><div class="bar-fill" data-w="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span class="skill-label">C / C++ · Proficient</span><span class="skill-pct">75%</span></div>
             <div class="bar"><div class="bar-fill" data-w="75"></div></div>
           </div>
-          <div class="skill-item">
-            <div class="skill-meta"><span class="skill-label">C/C++</span><span class="skill-pct">65%</span></div>
-            <div class="bar"><div class="bar-fill" data-w="65"></div></div>
-          </div>
         </article>
+
         <article class="skill-card reveal reveal-d2" data-skill-card>
-          <div class="skill-cat">Communication</div>
-          <div class="skill-name">Languages</div>
+          <div class="skill-cat">Hardware &amp; Circuits</div>
+          <div class="skill-name">Embedded &amp; Analysis</div>
+          <ul class="skill-list">
+            <li class="skill-tag-item"><span>AVR Microcontrollers</span><span class="skill-badge">C Firmware</span></li>
+            <li class="skill-tag-item"><span>Circuit Analysis</span><span class="skill-badge">Multi-Port</span></li>
+            <li class="skill-tag-item"><span>Schematic Analysis</span><span class="skill-badge">Hardware</span></li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal reveal-d3" data-skill-card>
+          <div class="skill-cat">Leadership &amp; Execution</div>
+          <div class="skill-name">Working Style</div>
+          <ul class="skill-list">
+            <li class="skill-tag-item"><span>Team Coordination</span><span class="skill-badge">28-Person Lead</span></li>
+            <li class="skill-tag-item"><span>Technical Documentation</span><span class="skill-badge">Structured</span></li>
+            <li class="skill-tag-item"><span>Precision Work</span><span class="skill-badge">Detail-Driven</span></li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal reveal-d3" data-skill-card>
+          <div class="skill-cat">Languages</div>
+          <div class="skill-name">Proficiency</div>
           <div class="skill-item">
             <div class="skill-meta"><span class="skill-label">German</span><span class="skill-pct">C2</span></div>
-            <div class="bar"><div class="bar-fill" data-w="96"></div></div>
+            <div class="bar"><div class="bar-fill" data-w="98"></div></div>
           </div>
           <div class="skill-item">
             <div class="skill-meta"><span class="skill-label">English</span><span class="skill-pct">C2</span></div>
-            <div class="bar"><div class="bar-fill" data-w="92"></div></div>
+            <div class="bar"><div class="bar-fill" data-w="96"></div></div>
           </div>
-        </article>
-        <article class="skill-card reveal reveal-d3" data-skill-card>
-          <div class="skill-cat">Soft Skills</div>
-          <div class="skill-name">Core Strengths</div>
-          <div class="skill-item">
-            <div class="skill-meta"><span class="skill-label">Precision</span><span class="skill-pct">9/10</span></div>
-            <div class="bar"><div class="bar-fill" data-w="90"></div></div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-meta"><span class="skill-label">Teamwork</span><span class="skill-pct">9/10</span></div>
-            <div class="bar"><div class="bar-fill" data-w="88"></div></div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-meta"><span class="skill-label">Problem-solving</span><span class="skill-pct">8/10</span></div>
-            <div class="bar"><div class="bar-fill" data-w="85"></div></div>
-          </div>
+          <p style="font-size:12px;color:var(--c-muted);margin-top:.75rem;">Native / full professional proficiency in both languages.</p>
         </article>
       </div>
     </div>
@@ -630,29 +656,28 @@ footer{
       <div class="reveal">
         <div class="section-tag">Academic Background</div>
         <h2 class="section-title">Education</h2>
-        <p class="section-desc">Solid foundations in electrical engineering, mathematics, and embedded systems.</p>
+        <p class="section-desc">Foundations in electrical engineering, circuit theory, and embedded microcontroller systems.</p>
       </div>
       <div class="tl" id="eduTl">
         <article class="tl-item reveal">
           <div class="tl-dot"></div>
-          <div class="tl-date">Oct 2025 — present</div>
-          <div class="tl-title">Bachelor of Science · Electrical & Computer Engineering</div>
-          <div class="tl-org">Technical University of Munich</div>
+          <div class="tl-date">Oct 2025 — Present</div>
+          <div class="tl-title">B.Sc. Electrical Engineering &amp; Information Technology</div>
+          <div class="tl-org">Technical University of Munich (TUM)</div>
           <ul class="tl-list">
-            <li>Leading a 28-member team in a robot-building project</li>
-            <li>Circuit analysis with focus on multi-port network theory</li>
+            <li>Led a 28-member team in an interdisciplinary robotics project</li>
             <li>Embedded systems development with AVR microcontrollers in C</li>
           </ul>
         </article>
         <article class="tl-item reveal reveal-d1">
           <div class="tl-dot"></div>
           <div class="tl-date">Sep 2023 — May 2025</div>
-          <div class="tl-title">Gymnasium Diploma (Abitur)</div>
-          <div class="tl-org">Peter-Vischer-Schule Nuremberg</div>
+          <div class="tl-title">Abitur (University Entrance Certificate)</div>
+          <div class="tl-org">Peter-Vischer-Schule, Nuremberg</div>
           <ul class="tl-list">
-            <li>Emphasis on science, technology, and language courses</li>
-            <li>Graduated with final grade average of 1.3 — best in year</li>
-            <li>Elected school representative for 2022–23 academic year</li>
+            <li>Graduated top of the class — GPA 1.3 (scale: 1.0 best, 4.0 pass)</li>
+            <li>Advanced coursework in natural sciences and technology</li>
+            <li>Elected student representative for the 2022/23 academic year</li>
           </ul>
         </article>
       </div>
@@ -663,18 +688,28 @@ footer{
   <section class="section" id="experience">
     <div class="wrap">
       <div class="reveal">
-        <div class="section-tag">Work History</div>
+        <div class="section-tag">Work Experience</div>
         <h2 class="section-title">Experience</h2>
       </div>
       <div class="tl" id="expTl">
         <article class="tl-item reveal">
           <div class="tl-dot"></div>
-          <div class="tl-date">11–15 Jul 2022</div>
+          <div class="tl-date">Sep 2026 — Present</div>
+          <div class="tl-title">Technical Working Student</div>
+          <div class="tl-org">Autobahn GmbH des Bundes · Munich</div>
+          <ul class="tl-list">
+            <li>Support technical projects involving algorithms and photovoltaics within the Operations and Traffic division</li>
+            <li>Visit project sites to discuss technical requirements and coordinate with on-site teams</li>
+          </ul>
+        </article>
+        <article class="tl-item reveal reveal-d1">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Jul 2022</div>
           <div class="tl-title">Electrical Engineering Intern</div>
           <div class="tl-org">Siemens Energy · Nuremberg</div>
           <ul class="tl-list">
-            <li>Shadowed measurement and testing operations in transformer manufacturing</li>
-            <li>Gained practical insight into quality assurance and technical production workflows</li>
+            <li>Supported measurement and testing procedures in transformer manufacturing</li>
+            <li>Gained practical insights into quality assurance and technical production workflows</li>
           </ul>
         </article>
       </div>
@@ -686,9 +721,9 @@ footer{
     <div class="wrap">
       <div class="contact-box reveal">
         <div>
-          <div class="section-tag">Let's talk</div>
-          <h2 class="contact-title">Open to work &<br>collaboration</h2>
-          <p class="contact-sub">Available for working student positions, internships, and technical project collaborations. Response within 24 hours.</p>
+          <div class="section-tag">Contact</div>
+          <h2 class="contact-title">Open to technical roles &amp;<br>engineering collaborations</h2>
+          <p class="contact-sub">Reach out regarding working student opportunities, engineering internships, or collaborative projects in Munich and beyond.</p>
           <div class="contact-links">
             <a class="contact-link" href="mailto:nakulan.sundarraju@tum.de" data-copy="nakulan.sundarraju@tum.de">
               <svg class="contact-icon" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
@@ -700,7 +735,7 @@ footer{
             </a>
             <span class="contact-link">
               <svg class="contact-icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              81549 Munich
+              Munich, Germany
             </span>
           </div>
         </div>
@@ -753,9 +788,7 @@ footer{
     entries.forEach(e=>{
       if(e.isIntersecting){
         e.target.classList.add('visible');
-        // Bars
         e.target.querySelectorAll('.bar-fill[data-w]').forEach(b=>{b.style.width=b.dataset.w+'%'});
-        // Timeline line
         if(e.target.classList.contains('tl')){e.target.classList.add('revealed')}
       }
     });
